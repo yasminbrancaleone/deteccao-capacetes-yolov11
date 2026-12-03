@@ -1,0 +1,7 @@
+path: C:/Users/Yasmin/Documents/git/yolo-analise/dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names: ['com_capacete', 'sem_capacete']
